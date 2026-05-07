@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Testimoni — Rama Portfolio</title>
+
+<style>
+:root{
+  --bg:#070b14;
+  --text:rgba(255,255,255,.92);
+  --muted:rgba(255,255,255,.65);
+  --line:rgba(255,255,255,.12);
+  --card:rgba(255,255,255,.05);
+  --accent:#7c5cff;
+  --radius:18px;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:sans-serif;
+  background:#070b14;
+  color:var(--text);
+  padding:40px 20px;
+}
+
+/* blur background */
+body::before,
+body::after{
+  content:"";
+  position:fixed;
+  width:400px;
+  height:400px;
+  border-radius:50%;
+  filter:blur(120px);
+  opacity:.25;
+  z-index:-1;
+}
+
+body::before{
+  background:#7c5cff;
+  top:-100px;
+  left:-100px;
+}
+
+body::after{
+  background:#22d3ee;
+  bottom:-100px;
+  right:-100px;
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+}
+
+.title{
+  margin-bottom:30px;
+}
+
+.title h1{
+  font-size:42px;
+}
+
+.title p{
+  color:var(--muted);
+  margin-top:8px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:20px;
+  backdrop-filter:blur(10px);
+}
+
+.card p{
+  color:var(--muted);
+  line-height:1.7;
+  font-size:14px;
+}
+
+.user{
+  margin-top:16px;
+  font-weight:600;
+}
+
+.back{
+  display:inline-block;
+  margin-top:40px;
+  padding:10px 14px;
+  border-radius:12px;
+  border:1px solid var(--line);
+  color:var(--text);
+  text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="title">
+    <h1>Testimoni</h1>
+    <p>Beberapa feedback dari client dan partner.</p>
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <p>
+        “Desainnya bersih dan profesional. Pengerjaan cepat dan komunikatif.”
+      </p>
+      <div class="user">— Client UMKM</div>
+    </div>
+
+    <div class="card">
+      <p>
+        “Layout modern dan enak dilihat. Sangat membantu branding usaha.”
+      </p>
+      <div class="user">— Local Brand</div>
+    </div>
+
+    <div class="card">
+      <p>
+        “UI website rapi dan responsive di mobile.”
+      </p>
+      <div class="user">— Startup Project</div>
+    </div>
+
+  </div>
+
+  <a class="back" href="index.html">← Kembali ke Portfolio</a>
+
+</div>
+
+</body>
+</html>
